@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bubbles</title>
+  <style>
+    html, body { margin: 0; height: 100%; overflow: hidden; background: #061a33; font-family: system-ui, sans-serif; }
+    canvas { display: block; cursor: crosshair; }
+    #hud { position: fixed; top: 12px; left: 14px; color: #cfe8ff; font-size: 14px; user-select: none; }
+    a { color: #8fd3ff; }
+  </style>
+</head>
+<body>
+  <canvas id="sky"></canvas>
+  <div id="hud">Popped: <strong id="score">0</strong> · move to push, click to pop, space for a burst · <a href="../">back</a></div>
+  <script src="bubbles.js"></script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Canvas games</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 860px; margin: 0 auto; padding: 1.5rem; color: #1c2733; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem; }
+    a.card { display: block; border: 1px solid #dfe5ec; border-radius: 14px; overflow: hidden; color: inherit; text-decoration: none; }
+    a.card img { width: 100%; display: block; aspect-ratio: 12 / 7; object-fit: cover; }
+    a.card div { padding: .8rem 1rem; }
+    .muted { color: #5c6b7a; }
+  </style>
+</head>
+<body>
+  <h1>Canvas games</h1>
+  <p class="muted">Small browser games and animations in plain HTML, CSS and JavaScript. No libraries.</p>
+  <div class="grid">
+    <a class="card" href="slingshot/"><img src="slingshot/screenshot.jpg" alt="Stone Toss"><div><strong>Stone Toss</strong><br><span class="muted">Slingshot physics game</span></div></a>
+    <a class="card" href="bubbles/"><img src="bubbles/screenshot.jpg" alt="Bubbles"><div><strong>Bubbles</strong><br><span class="muted">Interactive bubble animation</span></div></a>
+  </div>
+</body>
+</html>
